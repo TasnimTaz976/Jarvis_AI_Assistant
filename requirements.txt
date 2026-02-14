@@ -1,0 +1,25 @@
+# Jarvis AI Assistant - Python Dependencies
+
+# Core Speech Recognition
+speechrecognition==3.14.5
+PyAudio==0.2.14
+
+# Text-to-Speech
+pyttsx3==2.99
+
+# Automation
+pyautogui==0.9.54
+keyboard==0.13.5
+
+# System & Utilities
+pywin32==311
+
+# AI Brain - Phase 2 (Local LLM)
+requests==2.32.5
+
+# Additional dependencies (installed automatically)
+pygetwindow==0.0.9
+pymsgbox==2.0.1
+pyperclip==1.11.0
+pyscreeze==1.0.1
+pytweening==1.2.0

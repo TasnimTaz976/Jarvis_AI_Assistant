@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+jarvis_env/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Personal/Sensitive Data
+learned_commands.py
+custom_shortcuts.py
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Audio files
+*.wav
+*.mp3
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Test files
+test_*.py.bak
